@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fast Farming</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <div id="ui">
+      <header id="topbar">
+        <div class="coins"><span class="coin"></span><span id="coins">0</span></div>
+        <div class="levelbox"><span id="level">Level 1</span><div class="xpbar"><div id="xpfill"></div></div></div>
+        <div class="toggles">
+          <button id="t-replant" class="toggle" title="Harvested plots are replanted with the same crop right away">Auto-replant</button>
+          <button id="t-produce" class="toggle" title="Workshops start on their own when they have the ingredients">Auto-produce</button>
+        </div>
+        <div class="actions">
+          <button id="b-market">Market</button>
+          <button id="b-help">Help</button>
+          <button id="b-new">New game</button>
+        </div>
+      </header>
+
+      <aside id="left">
+        <section class="card">
+          <h2>Abilities</h2>
+          <div id="abilities"></div>
+        </section>
+        <section class="card">
+          <h2>Workers</h2>
+          <div id="workers"></div>
+        </section>
+        <section class="card">
+          <h2>Barn</h2>
+          <div id="barn"><p class="empty">Nothing stored yet.</p></div>
+        </section>
+      </aside>
+
+      <div id="seedbar"></div>
+
+      <div id="bottomright">
+        <p id="hint"></p>
+        <button id="b-build" class="big">Build</button>
+      </div>
+
+      <aside id="panel" class="hidden"></aside>
+      <div id="toasts"></div>
+      <div id="floats"></div>
+      <div id="modal" class="hidden"></div>
+    </div>
+
+    <script src="lib/three.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/models.js"></script>
+    <script src="js/world.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
